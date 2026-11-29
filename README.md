@@ -1,4 +1,4 @@
-# Zerulur: elecciones al consejo — laboratorio de testing
+# Zerulur: elecciones al consejo — laboratorio de pruebas
 
 API REST de las elecciones de Zerulur. **La aplicación ya está escrita; lo que falta son los tests.**
 

@@ -1,7 +1,7 @@
 {
   "name": "zerulur-elecciones",
   "version": "1.0.0",
-  "description": "Elecciones al consejo de Zerulur: API REST para el laboratorio de testing.",
+  "description": "Elecciones al consejo de Zerulur: API REST para el laboratorio de pruebas.",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
