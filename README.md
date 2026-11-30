@@ -12,8 +12,9 @@ npm test                   # ejecutar todos los tests
 npm run test:coverage      # tests + informe de cobertura
 ```
 
-Para probar la API a mano, el día de las elecciones es el 6 de diciembre de 2026, así que hoy los
-colegios están cerrados. Por eso hay dos formas de arrancar el servidor con una hora fijada:
+Las elecciones son el 6 de diciembre de 2026, de 09:00 a 20:00, y la API usa la hora real del
+ordenador: fuera de esa franja rechaza los votos. Para probarla a mano hay dos formas de arrancar el
+servidor con una hora fijada:
 
 ```bash
 npm run start:open         # colegios abiertos (12:00)
@@ -31,7 +32,7 @@ npm run start:closed       # colegios cerrados (21:00)
 | `tests/unit/election.service.test.js` | el servicio con el repositorio y el reloj simulados (reglas 1-4 y 8) |
 | `tests/integration/elections.routes.test.js` | la API completa con SuperTest (códigos de estado y un flujo completo) |
 
-- Rellenar el fichero `ERRORES.md` de la raíz, con la tabla de errores y las dos preguntas.
+- Rellenar el fichero `ERRORES.md` de la raíz, con la tabla de errores y la explicación de la cobertura.
 
 Los cuatro ficheros tienen ahora un `test.todo`: sustituidlo por vuestros tests.
 

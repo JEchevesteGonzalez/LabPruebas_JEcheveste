@@ -8,12 +8,8 @@
 | 2 |       |                           |      |             |
 | 3 |       |                           |      |             |
 
-## Preguntas
+## Cobertura
 
-**1. Para cada error: ¿por qué lo ha detectado vuestro tipo de test? ¿Lo detectaría otro tipo de test? ¿Por qué?**
-
-<!-- Respuesta -->
-
-**2. Sobre un test en verde que no ha detectado ningún error: ¿qué garantiza y qué no garantiza?**
+¿Qué líneas de `src/services/election.service.js` quedan sin cubrir, y por qué?
 
 <!-- Respuesta -->
