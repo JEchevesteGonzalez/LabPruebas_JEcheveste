@@ -23,7 +23,7 @@ npm run start:closed       # colegios cerrados (21:00)
 
 ## Qué hay que hacer
 
-- Escribir los tests en los cuatro ficheros que ya existen:
+- Escribir los tests en los cuatro ficheros que ya existen. Los casos que hay que cubrir, con su entrada y su resultado esperado, están en las Tablas 4 a 7 del enunciado:
 
 | Fichero | Qué va dentro |
 |---|---|

@@ -1,4 +1,5 @@
 // Tests del servicio (reglas 1-4 y 8), con el repositorio y el reloj simulados.
+// Los casos están en la Tabla 6 del enunciado.
 jest.mock("../../src/repositories/votes.repository");
 jest.mock("../../src/utils/clock");
 

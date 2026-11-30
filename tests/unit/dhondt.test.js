@@ -1,5 +1,5 @@
 // Tests unitarios de filterByThreshold y allocateSeats (reglas 6 y 7).
-// Son funciones puras. Calculad los cocientes a mano antes de decidir el resultado esperado.
+// Los casos están en la Tabla 5 del enunciado. Son funciones puras: no necesitan mocks.
 const { filterByThreshold, allocateSeats } = require("../../src/utils/dhondt");
 
 describe("D'Hondt", () => {
