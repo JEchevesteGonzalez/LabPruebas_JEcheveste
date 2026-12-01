@@ -18,4 +18,29 @@ describe("Election service", () => {
   });
 
   test.todo("escribid aquí vuestros tests");
+  test("DNI no válido", () => {
+    expect(() => service.vote({ dni: "00000000X", candidateId: "latxa" }).toThrow("Invalid DNI"));
+    expect(repository.save).not.toHaveBeenCalled();
+  });
+  test("09:00 en punto", () => {
+    clock.now.mockReturnValue(new Date("2026-12-06T09:00:00+01:00")); 
+    expect(() => service.vote({ dni: "12345678Z", candidateId: "latxa" }).toEqual({ message: "Vote registered", candidateId: "latxa" }));
+  });
+  test("20:00 en punto", () => {
+    clock.now.mockReturnValue(new Date("2026-12-06T20:00:00+01:00")); 
+    expect(() => service.vote({ dni: "12345678Z", candidateId: "latxa" }).toThrow("Voting is closed "));
+  });
+  test("Antes de las 09:00", () => {
+    clock.now.mockReturnValue(new Date("2026-12-06T08:59:59+01:00")); 
+    expect(() => service.vote({ dni: "12345678Z", candidateId: "latxa" }).toThrow("Voting is closed "));
+  });
+  test("Candidatura desconocida", () => {
+    expect(() => service.vote({ dni: "12345678Z", candidateId: "perplexity" }).toThrow("Unknown candidate"));
+    expect(repository.save).not.toHaveBeenCalled();
+  });
+  test("Voto en blanco", () => {
+    expect(() => service.vote({ dni: "12345678Z", candidateId: "" }).toEqual({ message: "Vote registered", candidateId: "" }));
+    expect(repository.save).toHaveBeenCalledWith("12345678Z");
+    expect(repository.save).toHaveBeenCalledWith("");
+  });
 });

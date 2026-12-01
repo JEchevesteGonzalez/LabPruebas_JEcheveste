@@ -2,11 +2,11 @@
 
 ## Tabla de errores
 
-| # | Regla | Test que detecta el error | Tipo | Explicación |
-|---|-------|---------------------------|------|-------------|
-| 1 |       |                           |      |             |
-| 2 |       |                           |      |             |
-| 3 |       |                           |      |             |
+| # | Regla |    Test que detecta el error     |  Tipo  |                     Explicación                       |
+|---|-------|----------------------------------|--------|-------------------------------------------------------|
+| 1 |Regla 6|dhondt.test.js > Exactamente el 3%|Unitario|Esperado : ["chatgpt", "latxa"]; Recibido : ["chatgpt"]|
+| 2 |       |                                  |        |                                                       |
+| 3 |       |                                  |        |                                                       |
 
 ## Cobertura
 
